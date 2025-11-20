@@ -1,0 +1,5 @@
+{
+  "keywords": ["Golang", "Backend", "برمجة", "Scraping","Laravel","PHP","Linux","Web Development"],
+  "blocklist": ["Wordpress", "Java"],
+  "max_concurrent": 5
+}
